@@ -1,1 +1,4 @@
-Welcome to the vscode-sqltools wiki!
+Welcome to the SQLTools wiki!
+
+* [Connections](Connections.md)
+* [Options](Options.md)
