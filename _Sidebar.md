@@ -1,5 +1,5 @@
-## [Home Page](wiki/Home)
+## [Home Page](Home)
 ## Setup
 
-* [Connections](wiki/Connections)
-* [Options](wiki/Options)
+* [Connections](Connections)
+* [Options](Options)
