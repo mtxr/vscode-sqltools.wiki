@@ -1,4 +1,4 @@
 Welcome to the SQLTools wiki!
 
-* [Connections](Connections.md)
-* [Options](Options.md)
+* [Connections](wiki/Connections.md)
+* [Options](wiki/Options.md)
