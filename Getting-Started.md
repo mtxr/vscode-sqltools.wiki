@@ -1,2 +1,2 @@
-1. [Connections](wiki/Connections)
-2. [Options](wiki/Options)
+1. [Connections](Connections)
+2. [Options](Options)
