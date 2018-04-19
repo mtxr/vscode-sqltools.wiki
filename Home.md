@@ -8,3 +8,4 @@ Welcome to the SQLTools wiki!
     1.  [Connections](wiki/connections)
     2.  [Options](wiki/options)
 2. [Connection Driver Options](wiki/connection-driver-options)
+
