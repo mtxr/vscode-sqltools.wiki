@@ -11,7 +11,8 @@ Open your user (or workspace) settings and add the following option:
             "database": "Database name",
             "username": "Username",
             "password": "You password",
-            "dialect": "Conncetion dialect"
+            "dialect": "Conncetion dialect",
+			"previewLimit": 20 // introduced in version v0.15.1
         },
         // example for MySQL
         {
