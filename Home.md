@@ -4,8 +4,8 @@ Welcome to the SQLTools wiki!
 
 ## Table of contents
 
-1. [Getting Started](wiki/getting-satarted)
+1. Getting Started
     1.  [Connections](wiki/connections)
     2.  [Options](wiki/options)
-2. [Connection Driver Options](wiki/connection-driver-options)
+2. [Connection Driver Options (help wanted)](wiki/connection-driver-options)
 
