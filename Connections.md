@@ -1,6 +1,6 @@
 Open your user (or workspace) settings and add the following option:
 
-```json
+```javascript
 {
   ...
    "sqltools.connections": [
