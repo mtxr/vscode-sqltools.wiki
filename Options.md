@@ -12,6 +12,7 @@ In your settings file (user or workspace) you can add the following options:
 | `sqltools.history_size` | Number of queries to keep on History. | `number` | | `100` |
 | `sqltools.show_result_on_tab` | Show results using new tab. | `boolean` | `[true,false]` | `false` | 
 | `sqltools.clear_output` | Clear output for new commands. | `boolean` | `[true,false]` | `false` | 
+| `sqltools.previewLimit` | Global show records limit. | `number` | | `10` | 
 
 
 ## Format Options
