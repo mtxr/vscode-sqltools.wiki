@@ -1,4 +1,16 @@
-Open your user (or workspace) settings and add the following option:
+# Connections
+
+You can add new connections using one of the methods below.
+
+## Via UI
+
+Open the `Command Palette`, search for `Add new Server`.
+
+![Add New Connection UI](https://raw.githubusercontent.com/mtxr/vscode-sqltools/master/static/add_new_connection_ui.gif)
+
+## Via VSCode settings files
+
+Open your user (or workspace) settings and add connection adding lines like below:
 
 ```javascript
 {
