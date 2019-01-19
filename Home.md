@@ -5,7 +5,7 @@ Welcome to the SQLTools wiki!
 ## Table of contents
 
 1. Getting Started
-    1.  [Connections](wiki/connections)
-    2.  [Options](wiki/options)
+    1.  [Connections](connections)
+    2.  [Options](options)
 2. Connection Driver Options (help wanted)
 3. [Migrating from v0.0*.* to v0.1*.*](Migrating-from-v0.0*.*-to-v0.1*.*)
